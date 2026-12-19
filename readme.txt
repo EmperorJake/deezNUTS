@@ -8,8 +8,17 @@ NUTS UNREALISTIC TRAIN SET README
 NUTS Unrealistic Train Set is hoping to extend OpenTTD gameplay to the fullest,
 attempting to offer as many various trains as possible, and also making the game
 fun when playing a normal chronologically going game.
-Also by adding various utility features like universal rail, universal wagons,
-engine flipping or logic engines.
+Also by adding various utility features like universal wagons and engine
+flipping. This version uses the default rail, electrified rail, monorail and
+maglev railtypes. The WET vehicles are disabled, the logic engines have been
+removed, and trains use the standard OpenTTD curve speed rules. All
+remaining wagon types are enabled at their normal introduction dates.
+The three organic SLUG maglev engines have also been removed.
+
+Railtype assignment notes:
+- The experimental ULTIMATE WAGON (IDs 666-669) was already disabled. It
+  originally used PURR for cross-technology compatibility and has no direct
+  default railtype equivalent. RAIL is a provisional label in its inactive code.
 
 As this train set is a direct outcome from my experience at playing at
 openttdcoop, it is vital to know the basics about it.

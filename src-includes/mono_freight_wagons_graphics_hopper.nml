@@ -672,7 +672,6 @@ item_MEOW_mono_03: MEOW_hopper_cargo_switch;
 item_MEOW_mono_04: MEOW_hopper_cargo_switch;
 item_MEOW_mono_05: MEOW_hopper_cargo_switch;
 item_MEOW_mono_06: MEOW_hopper_cargo_switch;
-item_MEOW_mono_b1: MEOW_hopper_cargo_switch;
 
 monohopper_wagon_switch;
 }

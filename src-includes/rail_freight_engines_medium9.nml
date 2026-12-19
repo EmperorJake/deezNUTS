@@ -78,8 +78,7 @@ item(FEAT_TRAINS, item_railmedium9, 47) { //ID47
         speed:                        201 km/h; // actually 140, but there are rounding errors
         misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
         refit_cost:                   0;
-        track_type:                   RAIL;
-		curve_speed_mod:              0;
+        track_type:                   ELRL;
         ai_special_flag:              AI_FLAG_CARGO;
         power:                        7000 hp;
         running_cost_base:            RUNNING_COST_ELECTRIC;

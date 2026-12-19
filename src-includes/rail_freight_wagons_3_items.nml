@@ -21,10 +21,9 @@ item(FEAT_TRAINS, item_railflatbed2, 413) { //ID413
         running_cost_factor:          0;
         sprite_id:                    SPRITE_ID_NEW_TRAIN;
         speed:                        0;
-        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_TILT, TRAIN_FLAG_FLIP, TRAIN_FLAG_MU, TRAIN_FLAG_2CC);
+        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_FLIP, TRAIN_FLAG_MU, TRAIN_FLAG_2CC);
         refit_cost:                   0;
         track_type:                   RAIL;
-        curve_speed_mod:              32;
         ai_special_flag:              AI_FLAG_CARGO;
         power:                        0;
         running_cost_base:            RUNNING_COST_NONE;
@@ -51,19 +50,6 @@ item(FEAT_TRAINS, item_railflatbed2, 413) { //ID413
 		weight:				20;
 		}
 }
-if (param_wagons == 0) {
-	item(FEAT_TRAINS, item_railflatbed2, 413) {
-		property {
-		climates_available: NO_CLIMATE;
-		}
-	}
-} else  {
-	item(FEAT_TRAINS, item_railflatbed2, 413) {
-		property {
-		climates_available: ALL_CLIMATES;
-		}
-	}
-}
 //ITEM
 item(FEAT_TRAINS, item_railhopper2, 423) { //ID423
 	property {
@@ -84,10 +70,9 @@ item(FEAT_TRAINS, item_railhopper2, 423) { //ID423
         running_cost_factor:          0;
         sprite_id:                    SPRITE_ID_NEW_TRAIN;
         speed:                        0;
-        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_TILT, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
+        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
         refit_cost:                   0;
         track_type:                   RAIL;
-        curve_speed_mod:              32;
         ai_special_flag:              AI_FLAG_CARGO;
         power:                        0;
         running_cost_base:            RUNNING_COST_NONE;
@@ -114,19 +99,6 @@ item(FEAT_TRAINS, item_railhopper2, 423) { //ID423
 		weight:				20;
 	}
 }
-if (param_wagons == 0) {
-	item(FEAT_TRAINS, item_railhopper2, 423) {
-		property {
-		climates_available: NO_CLIMATE;
-		}
-	}
-} else  {
-	item(FEAT_TRAINS, item_railhopper2, 423) {
-		property {
-		climates_available: ALL_CLIMATES;
-		}
-	}
-}
 //ITEM
 item(FEAT_TRAINS, item_railtanker2, 433) { //ID433
 	property {
@@ -147,10 +119,9 @@ item(FEAT_TRAINS, item_railtanker2, 433) { //ID433
         running_cost_factor:          0;
         sprite_id:                    SPRITE_ID_NEW_TRAIN;
         speed:                        0;
-        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_TILT, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
+        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
         refit_cost:                   0;
         track_type:                   RAIL;
-        curve_speed_mod:              32;
         ai_special_flag:              AI_FLAG_CARGO;
         power:                        0;
         running_cost_base:            RUNNING_COST_NONE;
@@ -177,19 +148,6 @@ item(FEAT_TRAINS, item_railtanker2, 433) { //ID433
 		weight:				20;
 			}
 }
-if (param_wagons == 0) {
-	item(FEAT_TRAINS, item_railtanker2, 433) {
-		property {
-		climates_available: NO_CLIMATE;
-		}
-	}
-} else  {
-	item(FEAT_TRAINS, item_railtanker2, 433) {
-		property {
-		climates_available: ALL_CLIMATES;
-		}
-	}
-}
 
 //ITEM
 item(FEAT_TRAINS, item_railuniversal2, 443) { //ID443
@@ -211,10 +169,9 @@ item(FEAT_TRAINS, item_railuniversal2, 443) { //ID443
         running_cost_factor:          0;
         sprite_id:                    SPRITE_ID_NEW_TRAIN;
         speed:                        0;
-        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_TILT, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
+        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
         refit_cost:                   0;
         track_type:                   RAIL;
-        curve_speed_mod:              32;
         ai_special_flag:              AI_FLAG_CARGO;
         power:                        0;
         running_cost_base:            RUNNING_COST_NONE;

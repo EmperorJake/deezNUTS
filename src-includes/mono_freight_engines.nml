@@ -1,58 +1,4 @@
 //PURCHASE MENU
-spriteset(spriteset_purchaseMenu_monoWTF1, 			"gfx/PurchaseMenu.png"){template_purchaseMenu(4,21)}
-spriteset(spriteset_purchaseMenu_monoWTF2, 			"gfx/PurchaseMenu.png"){template_purchaseMenu(4,22)}
-spriteset(spriteset_purchaseMenu_monoWTF3, 			"gfx/PurchaseMenu.png"){template_purchaseMenu(4,23)}
-spriteset(spriteset_purchaseMenu_monoWTF4, 			"gfx/PurchaseMenu.png"){template_purchaseMenu(4,24)}
-//SPRITESETS
-spriteset(spriteset_train_monoWTF1_1, "gfx/monoWTF.png") { template_engine32WTF(0, 0) }
-spriteset(spriteset_train_monoWTF1_2, "gfx/monoWTF.png") { template_engine32WTF(0, 1) }
-spriteset(spriteset_train_monoWTF1_3, "gfx/monoWTF.png") { template_engine32WTF(0, 2) }
-spriteset(spriteset_train_monoWTF1_4, "gfx/monoWTF.png") { template_engine32WTF(0, 3) }
-spriteset(spriteset_train_monoWTF1_5, "gfx/monoWTF.png") { template_engine32WTF(0, 4) }
-
-spriteset(spriteset_train_monoWTF2_1, "gfx/monoWTF.png") { template_engine32WTF(0, 6) }
-spriteset(spriteset_train_monoWTF2_2, "gfx/monoWTF.png") { template_engine32WTF(0, 7) }
-spriteset(spriteset_train_monoWTF2_3, "gfx/monoWTF.png") { template_engine32WTF(0, 8) }
-spriteset(spriteset_train_monoWTF2_4, "gfx/monoWTF.png") { template_engine32WTF(0, 9) }
-spriteset(spriteset_train_monoWTF2_5, "gfx/monoWTF.png") { template_engine32WTF(0, 10) }
-
-spriteset(spriteset_train_monoWTF3_1, "gfx/monoWTF.png") { template_engine32WTF(0, 12) }
-spriteset(spriteset_train_monoWTF3_2, "gfx/monoWTF.png") { template_engine32WTF(0, 13) }
-spriteset(spriteset_train_monoWTF3_3, "gfx/monoWTF.png") { template_engine32WTF(0, 14) }
-spriteset(spriteset_train_monoWTF3_4, "gfx/monoWTF.png") { template_engine32WTF(0, 15) }
-spriteset(spriteset_train_monoWTF3_5, "gfx/monoWTF.png") { template_engine32WTF(0, 16) }
-
-spriteset(spriteset_train_monoWTF4_1, "gfx/monoWTF.png") { template_engine32WTF(0, 18) }
-spriteset(spriteset_train_monoWTF4_2, "gfx/monoWTF.png") { template_engine32WTF(0, 19) }
-spriteset(spriteset_train_monoWTF4_3, "gfx/monoWTF.png") { template_engine32WTF(0, 20) }
-spriteset(spriteset_train_monoWTF4_4, "gfx/monoWTF.png") { template_engine32WTF(0, 21) }
-spriteset(spriteset_train_monoWTF4_5, "gfx/monoWTF.png") { template_engine32WTF(0, 22) }
-//END
-spriteset(spriteset_train_monoWTF1_1_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 0) }
-spriteset(spriteset_train_monoWTF1_2_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 1) }
-spriteset(spriteset_train_monoWTF1_3_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 2) }
-spriteset(spriteset_train_monoWTF1_4_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 3) }
-spriteset(spriteset_train_monoWTF1_5_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 4) }
-
-spriteset(spriteset_train_monoWTF2_1_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 6) }
-spriteset(spriteset_train_monoWTF2_2_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 7) }
-spriteset(spriteset_train_monoWTF2_3_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 8) }
-spriteset(spriteset_train_monoWTF2_4_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 9) }
-spriteset(spriteset_train_monoWTF2_5_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 10) }
-
-spriteset(spriteset_train_monoWTF3_1_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 12) }
-spriteset(spriteset_train_monoWTF3_2_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 13) }
-spriteset(spriteset_train_monoWTF3_3_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 14) }
-spriteset(spriteset_train_monoWTF3_4_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 15) }
-spriteset(spriteset_train_monoWTF3_5_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 16) }
-
-spriteset(spriteset_train_monoWTF4_1_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 18) }
-spriteset(spriteset_train_monoWTF4_2_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 19) }
-spriteset(spriteset_train_monoWTF4_3_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 20) }
-spriteset(spriteset_train_monoWTF4_4_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 21) }
-spriteset(spriteset_train_monoWTF4_5_end, "gfx/monoWTF.png") { template_engine32WTF_end(0, 22) }
-
-//PURCHASE MENU
 spriteset(spriteset_purchaseMenu_monomedium1, 		"gfx/PurchaseMenu.png"){template_purchaseMenu(1,10)}
 spriteset(spriteset_purchaseMenu_monomedium2, 		"gfx/PurchaseMenu.png"){template_purchaseMenu(1,11)}
 spriteset(spriteset_purchaseMenu_monomedium3, 		"gfx/PurchaseMenu.png"){template_purchaseMenu(1,12)}
@@ -101,7 +47,6 @@ spriteset(spriteset_purchaseMenu_MEOW_mono_03, 		"gfx/PurchaseMenu.png"){templat
 spriteset(spriteset_purchaseMenu_MEOW_mono_04, 		"gfx/PurchaseMenu.png"){template_purchaseMenu2(7,3)}
 spriteset(spriteset_purchaseMenu_MEOW_mono_05, 		"gfx/PurchaseMenu.png"){template_purchaseMenu2(7,4)}
 spriteset(spriteset_purchaseMenu_MEOW_mono_06, 		"gfx/PurchaseMenu.png"){template_purchaseMenu2(7,5)}
-spriteset(spriteset_purchaseMenu_MEOW_mono_b1, 		"gfx/PurchaseMenu.png"){template_purchaseMenu2(7,6)}
 
 spriteset(spriteset_train_MEOW_mono_01_base, 			"gfx/MEOW.png") 	{template_MEOW		(0,0,2)}
 spriteset(spriteset_train_MEOW_mono_01_yellow, 			"gfx/MEOW.png") 	{template_MEOW		(0,1,2)}
@@ -139,80 +84,6 @@ spriteset(spriteset_train_MEOW_mono_06_red, 			"gfx/MEOW.png") 	{template_MEOW		
 spriteset(spriteset_train_MEOW_mono_06_blue, 			"gfx/MEOW.png") 	{template_MEOW		(5,3,2)}
 spriteset(spriteset_train_MEOW_mono_06_green, 			"gfx/MEOW.png") 	{template_MEOW		(5,4,2)}
 
-spriteset(spriteset_train_MEOW_mono_b1_base, 			"gfx/MEOW.png") 	{template_MEOW		(6,0,2)}
-spriteset(spriteset_train_MEOW_mono_b1_yellow, 			"gfx/MEOW.png") 	{template_MEOW		(6,1,2)}
-spriteset(spriteset_train_MEOW_mono_b1_red, 			"gfx/MEOW.png") 	{template_MEOW		(6,2,2)}
-spriteset(spriteset_train_MEOW_mono_b1_blue, 			"gfx/MEOW.png") 	{template_MEOW		(6,3,2)}
-spriteset(spriteset_train_MEOW_mono_b1_green, 			"gfx/MEOW.png") 	{template_MEOW		(6,4,2)}
-
-random_switch (FEAT_TRAINS, SELF, monowtf1_power, bitmask(TRIGGER_VEHICLE_SERVICE, TRIGGER_VEHICLE_ANY_LOAD, TRIGGER_VEHICLE_UNLOAD_ALL )){
-1: 10000/2;
-1: 12000/2;
-1: 14000/2;
-}
-random_switch (FEAT_TRAINS, SELF, monowtf2_power, bitmask(TRIGGER_VEHICLE_SERVICE, TRIGGER_VEHICLE_ANY_LOAD, TRIGGER_VEHICLE_UNLOAD_ALL )){
-1: 12000/2;
-1: 15000/2;
-1: 18000/2;
-}
-random_switch (FEAT_TRAINS, SELF, monowtf3_power, bitmask(TRIGGER_VEHICLE_SERVICE, TRIGGER_VEHICLE_ANY_LOAD, TRIGGER_VEHICLE_UNLOAD_ALL )){
-1: 12000/2;
-1: 16000/2;
-1: 20000/2;
-}
-random_switch (FEAT_TRAINS, SELF, monowtf4_power, bitmask(TRIGGER_VEHICLE_SERVICE, TRIGGER_VEHICLE_ANY_LOAD, TRIGGER_VEHICLE_UNLOAD_ALL )){
-1: 14000/2;	//sad
-1: 20000/2;	//neutral
-1: 30000/2;	//happy
-}
-random_switch (FEAT_TRAINS, SELF, monowtf1_sprite){
-dependent: monowtf1_power;
-1: spriteset_train_monoWTF1_2;
-1: spriteset_train_monoWTF1_4;
-1: spriteset_train_monoWTF1_5;
-}
-random_switch (FEAT_TRAINS, SELF, monowtf2_sprite){
-dependent: monowtf2_power;
-1: spriteset_train_monoWTF2_1;
-1: spriteset_train_monoWTF2_3;
-1: spriteset_train_monoWTF2_5;
-}
-random_switch (FEAT_TRAINS, SELF, monowtf3_sprite){
-dependent: monowtf3_power;
-1: spriteset_train_monoWTF3_1;
-1: spriteset_train_monoWTF3_3;
-1: spriteset_train_monoWTF3_5;
-}
-random_switch (FEAT_TRAINS, SELF, monowtf4_sprite){
-dependent: monowtf4_power;
-1: spriteset_train_monoWTF4_1;
-1: spriteset_train_monoWTF4_3;
-1: spriteset_train_monoWTF4_5;
-}
-random_switch (FEAT_TRAINS, SELF, monowtf1_sprite_end){
-dependent: monowtf1_power;
-1: spriteset_train_monoWTF1_2_end;
-1: spriteset_train_monoWTF1_4_end;
-1: spriteset_train_monoWTF1_5_end;
-}
-random_switch (FEAT_TRAINS, SELF, monowtf2_sprite_end){
-dependent: monowtf2_power;
-1: spriteset_train_monoWTF2_1_end;
-1: spriteset_train_monoWTF2_3_end;
-1: spriteset_train_monoWTF2_5_end;
-}
-random_switch (FEAT_TRAINS, SELF, monowtf3_sprite_end){
-dependent: monowtf3_power;
-1: spriteset_train_monoWTF3_1_end;
-1: spriteset_train_monoWTF3_3_end;
-1: spriteset_train_monoWTF3_5_end;
-}
-random_switch (FEAT_TRAINS, SELF, monowtf4_sprite_end){
-dependent: monowtf4_power;
-1: spriteset_train_monoWTF4_1_end;
-1: spriteset_train_monoWTF4_3_end;
-1: spriteset_train_monoWTF4_5_end;
-}
 
 switch(FEAT_TRAINS, SELF, switch_mono_freight_engine_capacity, cargo_type_in_veh){
   PASS: 15;
@@ -249,33 +120,6 @@ switch (FEAT_TRAINS, SELF, switch_monomedium_TE, num_vehs_in_consist){
 19: 255-(36*5);
 20: 255-(38*5);
 255-(38*5);
-}
-switch (FEAT_TRAINS, SELF, switch_monomedium_TE_wet, num_vehs_in_consist){
-1 : 255*7/10;
-2 : 0+(255-1*5)*7/10;
-3 : 0+(255-(2 *5))*7/10;
-4 : 0+(255-(3 *5))*7/10;
-5 : 0+(255-(4 *5))*7/10;
-6 : 0+(255-(5 *5))*7/10;
-7 : 0+(255-(6 *5))*7/10;
-8 : 0+(255-(7 *5))*7/10;
-9 : 0+(255-(8 *5))*7/10;
-10: 0+(255-(9 *5))*7/10;
-11: 0+(255-(10*5))*7/10;
-12: 0+(255-(11*5))*7/10;
-13: 0+(255-(12*5))*7/10;
-14: 0+(255-(13*5))*7/10;
-15: 0+(255-(14*5))*7/10;
-16: 0+(255-(15*5))*7/10;
-17: 0+(255-(16*5))*7/10;
-18: 0+(255-(17*5))*7/10;
-19: 0+(255-(18*5))*7/10;
-20: 0+(255-(19*5))*7/10;
-(255-(19*5))*7/10;
-}
-switch(FEAT_TRAINS, SELF, monomedium_wetrail_te_switch, current_railtype){
-WETR: switch_monomedium_TE_wet;
-switch_monomedium_TE;
 }
 
 

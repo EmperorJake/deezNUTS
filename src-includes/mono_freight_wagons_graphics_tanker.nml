@@ -334,7 +334,6 @@ item_MEOW_mono_03: MEOW_tanker_cargo_switch;
 item_MEOW_mono_04: MEOW_tanker_cargo_switch;
 item_MEOW_mono_05: MEOW_tanker_cargo_switch;
 item_MEOW_mono_06: MEOW_tanker_cargo_switch;
-item_MEOW_mono_b1: MEOW_flatbed_cargo_switch;
 
 monotanker_wagon_switch;
 }
@@ -509,7 +508,6 @@ item_MEOW_mono_03: MEOW_universal_wagon_switch;
 item_MEOW_mono_04: MEOW_universal_wagon_switch;
 item_MEOW_mono_05: MEOW_universal_wagon_switch;
 item_MEOW_mono_06: MEOW_universal_wagon_switch;
-item_MEOW_mono_b1: MEOW_universal_wagon_switch;
 monouniversal_wagon_switch;
 }
 

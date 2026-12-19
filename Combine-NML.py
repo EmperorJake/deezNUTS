@@ -18,7 +18,7 @@ def process_line(line, prefix, output_nml):
   else:
     output_nml.write(line)
 
-main_nml = open('NUTS.nml', 'r')
+main_nml = open('nuts.nml', 'r')
 output_nml = open('NUTS-x-combined.nml', 'w')
 output_nml.close() # clear the content of the file
 output_nml = open('NUTS-x-combined.nml', 'w')

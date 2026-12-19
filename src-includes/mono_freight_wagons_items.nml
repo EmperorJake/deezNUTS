@@ -80,10 +80,9 @@ item(FEAT_TRAINS, item_monoflatbed, 511) { //ID511
         running_cost_factor:          0;
         sprite_id:                    SPRITE_ID_NEW_TRAIN;
         speed:                        0;
-        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_TILT, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
+        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
         refit_cost:                   0;
         track_type:                   MONO;
-		curve_speed_mod:              32;
         ai_special_flag:              AI_FLAG_CARGO;
         power:                        0;
         running_cost_base:            RUNNING_COST_NONE;
@@ -110,19 +109,6 @@ item(FEAT_TRAINS, item_monoflatbed, 511) { //ID511
 		weight:				15;
 		}
 }
-if (param_wagons == 0) {
-	item(FEAT_TRAINS, item_monoflatbed, 511) {
-		property {
-		climates_available: NO_CLIMATE;
-		}
-	}
-} else  {
-	item(FEAT_TRAINS, item_monoflatbed, 511) {
-		property {
-		climates_available: ALL_CLIMATES;
-		}
-	}
-}
 
 
 item(FEAT_TRAINS, item_monohopper, 521) { //ID521
@@ -144,10 +130,9 @@ item(FEAT_TRAINS, item_monohopper, 521) { //ID521
         running_cost_factor:          0;
         sprite_id:                    SPRITE_ID_NEW_TRAIN;
         speed:                        0;
-        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_TILT, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
+        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
         refit_cost:                   0;
         track_type:                   MONO;
-		curve_speed_mod:              32;
         ai_special_flag:              AI_FLAG_CARGO;
         power:                        0;
         running_cost_base:            RUNNING_COST_NONE;
@@ -172,19 +157,6 @@ item(FEAT_TRAINS, item_monohopper, 521) { //ID521
 		loading_speed:		8;
 		cost_factor:		30;
 		weight:				15;
-	}
-}
-if (param_wagons == 0) {
-	item(FEAT_TRAINS, item_monohopper, 521) {
-		property {
-		climates_available: NO_CLIMATE;
-		}
-	}
-} else  {
-	item(FEAT_TRAINS, item_monohopper, 521) {
-		property {
-		climates_available: ALL_CLIMATES;
-		}
 	}
 }
 
@@ -212,10 +184,9 @@ item(FEAT_TRAINS, item_monotanker, 531) { //ID531
         running_cost_factor:          0;
         sprite_id:                    SPRITE_ID_NEW_TRAIN;
         speed:                        0;
-        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_TILT, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
+        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
         refit_cost:                   0;
         track_type:                   MONO;
-		curve_speed_mod:              32;
         ai_special_flag:              AI_FLAG_CARGO;
         power:                        0;
         running_cost_base:            RUNNING_COST_NONE;
@@ -240,19 +211,6 @@ item(FEAT_TRAINS, item_monotanker, 531) { //ID531
 		loading_speed:		8;
 		cost_factor:		30;
 		weight: 15;
-	}
-}
-if (param_wagons == 0) {
-	item(FEAT_TRAINS, item_monotanker, 531) {
-		property {
-		climates_available: NO_CLIMATE;
-		}
-	}
-} else  {
-	item(FEAT_TRAINS, item_monotanker, 531) {
-		property {
-		climates_available: ALL_CLIMATES;
-		}
 	}
 }
 
@@ -284,10 +242,9 @@ item(FEAT_TRAINS, item_monouniversal, 541) { //ID541
         running_cost_factor:          0;
         sprite_id:                    SPRITE_ID_NEW_TRAIN;
         speed:                        0;
-        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_TILT, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
+        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
         refit_cost:                   0;
         track_type:                   MONO;
-		curve_speed_mod:              32;
         ai_special_flag:              AI_FLAG_CARGO;
         power:                        0;
         running_cost_base:            RUNNING_COST_NONE;

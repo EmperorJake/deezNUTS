@@ -74,7 +74,6 @@ item(FEAT_TRAINS, item_railfast6, 61) { //ID61
         misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
         refit_cost:                   0;
         track_type:                   RAIL;
-		curve_speed_mod:              -0.50;
         ai_special_flag:              AI_FLAG_CARGO;
         power:                        2500 hp;
         running_cost_base:            RUNNING_COST_DIESEL;

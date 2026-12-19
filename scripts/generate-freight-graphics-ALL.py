@@ -1527,10 +1527,6 @@ freight_long_normal_powered_list = [
   #['rail_fast9_powered', 67, 'visual_effect_and_powered(VISUAL_EFFECT_DEFAULT, 2, DISABLE_WAGON_POWER)', 'VISUAL_EFFECT_DISABLE', 'VISUAL_EFFECT_DISABLE'],
 ]
 freight_long_alternating_list = [
-  ['mono_wtf1', 111, 'monowtf1_sprite', 'monowtf1_sprite_end', 'switch_monoflatbed_main_meowornot'],
-  ['mono_wtf2', 113, 'monowtf2_sprite', 'monowtf2_sprite_end', 'switch_monoflatbed_main_meowornot'],
-  ['mono_wtf3', 115, 'monowtf3_sprite', 'monowtf3_sprite_end', 'switch_monoflatbed_main_meowornot'],
-  ['mono_wtf4', 117, 'monowtf4_sprite', 'monowtf4_sprite_end', 'switch_monoflatbed_main_meowornot'],
   
   ['mono_medium1', 131, 'spriteset_train_monomedium1', 'spriteset_train_monomedium1_end', 'switch_monoflatbed_main_meowornot'],
   ['mono_medium2', 133, 'spriteset_train_monomedium2', 'spriteset_train_monomedium2_end', 'switch_monoflatbed_main_meowornot'],

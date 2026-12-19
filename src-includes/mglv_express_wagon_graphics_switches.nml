@@ -17,25 +17,6 @@ DIAM: 8;
 8;
 }
 /*
-switch (FEAT_TRAINS, SELF, magpaxSLUG_capacity_switch, cargo_type_in_veh) {
-PASS: 20;
-MAIL: 10;
-VALU: 7;
-GOLD: 7;
-DIAM: 7;
-7;
-}
- CAPACITY SWITCH FOR OLD SLUG ENGINE */
-switch (FEAT_TRAINS, SELF, magpaxSLUGwagon_capacity_switch, cargo_type_in_veh) {
-PASS: 25;
-MAIL: 14;
-VALU: 12;
-GOLD: 12;
-DIAM: 12;
-12;
-}
-
-/*
 switch (FEAT_TRAINS, SELF, magpax20_capacity_switch, cargo_type_in_veh) {
 PASS: 48;
 MAIL: 24;
@@ -105,8 +86,6 @@ switch (FEAT_TRAINS, PARENT, pax_mglv_capacity_switch, vehicle_type_id) {
 	item_magice3: magpax35_capacity_switch;
 	item_magice4: magpax30_capacity_switch;
 
-	item_ANIMALEXPRESS: magpaxSLUGwagon_capacity_switch;
-	item_RAINBOWSLUG: magpaxSLUGwagon_capacity_switch;
 	item_MagCom1: magpax_local1_wagon_capacity_switch;
 
 	item_magstrong1: magpax_cargo_capacity_switch;
@@ -1006,10 +985,6 @@ switch(FEAT_TRAINS, SELF, switch_magcom1_front, position_in_consist){
 return switch_magcom1_rear;
 }
 */
-switch(FEAT_TRAINS, SELF, maglocal1_wetrail_power_switch, current_railtype){
-WETR: 30000*7/10;
-30000;
-}
 
 switch(FEAT_TRAINS, SELF, switch_magcom1_attach, vehicle_type_id){
 	item_MagCom1:            CB_RESULT_ATTACH_ALLOW;
@@ -1065,7 +1040,6 @@ item(FEAT_TRAINS, item_MagCom1, 300) { //ID300
         misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_FLIP, TRAIN_FLAG_MU, TRAIN_FLAG_2CC);
         refit_cost:                   0;
         track_type:                   MGLV;
-		curve_speed_mod:              8;
         ai_special_flag:              AI_FLAG_CARGO;
         power:                        3500 hp;
         running_cost_base:            RUNNING_COST_ELECTRIC;
@@ -1088,7 +1062,7 @@ item(FEAT_TRAINS, item_MagCom1, 300) { //ID300
 		can_attach_wagon: switch_magcom1_attach;
 		additional_text: string(info_meat_grinder);
 		speed: 							211; //maybe for wagons later, not now
-		power: 							maglocal1_wetrail_power_switch; //engine only
+		power: 							30000; //engine only
 		weight: 						80; //engine only
 		tractive_effort_coefficient:	255; //engine only
 		loading_speed:					magpax_local1_loadspeed_switch; //express engines AND all wagons
@@ -1164,24 +1138,6 @@ spriteset (spriteset_magice2_wagons_gold, 					"gfx/magpax.png"){template_wagon1
 spriteset (spriteset_magice3_wagons_gold, 					"gfx/magpax.png"){template_wagon16(2,2)}
 spriteset (spriteset_magice4_wagons_gold, 					"gfx/magpax.png"){template_wagon16(2,3)}
 
-
-//spriteset (spriteset_SLUG_wagons_pass, 					"gfx/EXPRESS_wagons.png"){template_expresswagons(16,14)}
-//spriteset (spriteset_SLUG_wagons_mail, 					"gfx/EXPRESS_wagons.png"){template_expresswagons(17,14)}
-//spriteset (spriteset_SLUG_wagons_gold, 					"gfx/EXPRESS_wagons.png"){template_expresswagons(18,14)}
-
-spriteset (spriteset_SLUG_wagons_pass, 					"gfx/magpax.png"){template_wagon16(0,5)}
-spriteset (spriteset_SLUG_wagons_mail, 					"gfx/magpax.png"){template_wagon16(1,5)}
-spriteset (spriteset_SLUG_wagons_gold, 					"gfx/magpax.png"){template_wagon16(2,5)}
-
-if (param_32bpp == 1) {
-alternative_sprites (spriteset_SLUG_wagons_pass, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP) 	{template_32bpp_vehicle4_MASK(0x03,0,"gfx_32bpp/SLUG_0000.png","gfx_32bpp/SLUG_mask_8bpp.png")}
-alternative_sprites (spriteset_SLUG_wagons_mail, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP) 	{template_32bpp_vehicle4_MASK(0x04,0,"gfx_32bpp/SLUG_0000.png","gfx_32bpp/SLUG_mask_8bpp.png")}
-alternative_sprites (spriteset_SLUG_wagons_gold, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP) 	{template_32bpp_vehicle4_MASK(0x05,0,"gfx_32bpp/SLUG_0000.png","gfx_32bpp/SLUG_mask_8bpp.png")}
-
-alternative_sprites (spriteset_SLUG_wagons_pass, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP) 	{template_32bpp_x1_vehicle4_MASK(0x03,0,"gfx_32bpp/SLUG_0000.png","gfx_32bpp/SLUG_mask_8bpp.png")}
-alternative_sprites (spriteset_SLUG_wagons_mail, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP) 	{template_32bpp_x1_vehicle4_MASK(0x04,0,"gfx_32bpp/SLUG_0000.png","gfx_32bpp/SLUG_mask_8bpp.png")}
-alternative_sprites (spriteset_SLUG_wagons_gold, ZOOM_LEVEL_NORMAL, BIT_DEPTH_32BPP) 	{template_32bpp_x1_vehicle4_MASK(0x05,0,"gfx_32bpp/SLUG_0000.png","gfx_32bpp/SLUG_mask_8bpp.png")}
-}//end of param_32bpp
 
 /*
 alternative_sprites (spriteset_magdefault1_wagons_pass, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP) 			{template_32bpp_vehicle4_MASK(0x00,0,"gfx_32bpp/MAG_EXPRESS_0000.png","gfx_32bpp/MAG_EXPRESS_mask_8bpp.png")}
@@ -1291,16 +1247,6 @@ switch (FEAT_TRAINS, SELF, switch_magice1_wagons, cargo_type_in_veh){
 					return spriteset_magice4_wagons_gold;
 				}
 
-switch (FEAT_TRAINS, SELF, switch_SLUG_wagons, cargo_type_in_veh){
-				PASS: spriteset_SLUG_wagons_pass;
-				MAIL: spriteset_SLUG_wagons_mail;
-				VALU: spriteset_SLUG_wagons_gold;
-				GOLD: spriteset_SLUG_wagons_gold;
-				DIAM: spriteset_SLUG_wagons_gold;
-				YETI: spriteset_SLUG_wagons_mail;
-				YETY: spriteset_SLUG_wagons_gold;
-				return	spriteset_SLUG_wagons_gold;
-				}
 
 
 switch (FEAT_TRAINS, PARENT, switch_pax_wagons_magice_engine_id, vehicle_type_id){
@@ -1330,9 +1276,6 @@ switch (FEAT_TRAINS, SELF, switch_pax_wagons_magice_end, position_in_consist_fro
 
 
 switch (FEAT_TRAINS, PARENT, switch_pax_wagons_maglev, vehicle_type_id){
-		item_SLUG:			switch_SLUG_wagons;
-		item_ANIMALEXPRESS:			switch_SLUG_wagons;
-		item_RAINBOWSLUG:	switch_SLUG_wagons;
 		item_magice1:		switch_pax_wagons_magice_end;
 		item_magice2:		switch_pax_wagons_magice_end;
 		item_magice3:		switch_pax_wagons_magice_end;
@@ -1382,9 +1325,6 @@ item_magice2: return 3;
 item_magice3: return 5;
 item_magice4: return 3;
 item_MagCom1: return 24;
-item_SLUG: return 5;
-item_ANIMALEXPRESS: return 5;
-item_RAINBOWSLUG: return 5;
 5;
 }
 switch (FEAT_TRAINS, SELF, switch_magpax_articulated, extra_callback_info1){
@@ -1408,10 +1348,9 @@ item(FEAT_TRAINS, item_magpax, 651) { //ID651
         running_cost_factor:          0;
         sprite_id:                    SPRITE_ID_NEW_TRAIN;
         speed:                        0;
-        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_TILT, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC, TRAIN_FLAG_MU);
+        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC, TRAIN_FLAG_MU);
         refit_cost:                   0;
         track_type:                   MGLV;
-		curve_speed_mod:              32;
         ai_special_flag:              AI_FLAG_PASSENGER;
         power:                        0;
         running_cost_base:            RUNNING_COST_NONE;
@@ -1438,7 +1377,5 @@ item(FEAT_TRAINS, item_magpax, 651) { //ID651
 		loading_speed:		magpax_loadspeed_switch;
 		cost_factor:		60;
 		weight:				40;
-		colour_mapping: RAINBOWWAGONS_enginecheck;
-		purchase_colour_mapping: CB_FAILED;
 	}
 }

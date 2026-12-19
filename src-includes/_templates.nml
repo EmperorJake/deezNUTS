@@ -294,32 +294,10 @@ template template_engine32WTF_mag_end(x, y) { //8/8 or 32px
 	[ 69+x, 29*y, 22, 21,  -7, -13]
 }
 
-template template_engine32WTF_SLUG(x, y) { //8/8 or 32px
-	//[left_x,  upper_y,    width,     height,     offset_x,     offset_y]
-	[  0+x, 29*y,  12, 28,  -5, -15]
-	[  13+x, 29*y, 22, 21, -13, -13]
-	[ 36+x, 29*y, 32, 16, -16, -11]
-	[ 69+x, 29*y, 22, 21,  -5, -12]
-	[ 92+x, 29*y,  12, 28,  -5, -17]
-	[ 105+x, 29*y, 22, 21, -13, -13]
-	[128+x, 29*y, 32, 16, -16, -11]
-	[161+x, 29*y, 22, 21,  -5, -12]
-}
-template template_engine32WTF_SLUG2(x, y) { //8/8 or 32px
-	//[left_x,  upper_y,    width,     height,     offset_x,     offset_y]
-	[  0+220*x, 29*y,  12, 28,  -5, -15]
-	[  13+220*x, 29*y, 30, 28, -17, -17]
-	[ 44+220*x, 29*y, 32, 16, -16, -11]
-	[ 77+220*x, 29*y, 30, 28,  -9, -16]
-	[ 108+220*x, 29*y,  12, 28,  -5, -17]
-	[ 121+220*x, 29*y, 30, 28, -17, -17]
-	[ 152+220*x, 29*y, 32, 16, -16, -11]
-	[ 185+220*x, 29*y, 30, 28,  -9, -16]
-}
 
 
 
-template template_MEOW(x, y, z) { //based on engine32WTF_SLUG2
+template template_MEOW(x, y, z) {
 //x = extra randoms, y = loading stages (0-3), z = cargo
 	[  0+220*x, 145*z+29*y,  12, 28,  -5, -15]
 	[  13+220*x, 145*z+29*y, 30, 28, -17, -17]
@@ -331,7 +309,7 @@ template template_MEOW(x, y, z) { //based on engine32WTF_SLUG2
 	[ 185+220*x, 145*z+29*y, 30, 28,  -9, -16]
 }
 
-template template_MEOW_end(x, y, z) { //based on engine32WTF_SLUG2
+template template_MEOW_end(x, y, z) {
 //x = extra randoms, y = loading stages (0-3), z = cargo
 	[ 108+220*x, 145*z+29*y,  12, 28,  -5, -17]
 	[ 121+220*x, 145*z+29*y, 30, 28, -17, -17]

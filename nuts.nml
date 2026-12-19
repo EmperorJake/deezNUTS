@@ -1,84 +1,12 @@
 grf {
-	grfid: "HA\01\01";
+	grfid: "\4A\4B\9A\01";
 	name: string(STR_GRF_NAME);
 	desc: string(STR_GRF_DESC);
 	version: 86;
 	url  : string(STR_GRF_WEBSITE);
 	min_compatible_version: 85;
 
-	param 0 {
-		param_wagons {
-			type: int;
-			name: string(STR_PARAM_WAGONS);
-			desc: string(STR_PARAM_PARAM_WAGONS_DESC);
-			min_value: 0;
-			max_value: 1;
-			def_value: 0;
-				names: {
-					0: string(STR_PARAM_WAGONS_REDUCED);
-					1: string(STR_PARAM_WAGONS_ALL);
-					};
-				}
-			}
-  	param 1 {
-		param_32bpp {
-			type: int;
-			name: string(STR_PARAM_32BPP);
-			desc: string(STR_PARAM_32BPP_DESC);
-			min_value: 0;
-			max_value: 1;
-			def_value: 1;
-				names: {
-					0: string(STR_PARAM_32BPP_OFF);
-					1: string(STR_PARAM_32BPP_ON);
-					};
-				}
-			}
-  	param 2 {
-		param_signals {
-			type: int;
-			name: string(STR_PARAM_SIGNALS);
-			desc: string(STR_PARAM_SIGNALS_DESC);
-			min_value: 0;
-			max_value: 3;
-			def_value: 2;
-				names: {
-					0: string(STR_PARAM_SIGNALS_OFF);
-					1: string(STR_PARAM_SIGNALS_WETRAIL);
-					2: string(STR_PARAM_SIGNALS_PURR);
-					3: string(STR_PARAM_SIGNALS_ALL_NUTS);
-					//4: string(STR_PARAM_SIGNALS_REPLACE);
-					};
-				}
-			}  
-  	param 3 {
-		param_signals_slot {
-			type: int;
-			name: string(STR_PARAM_SIGNALS_SLOT);
-			desc: string(STR_PARAM_SIGNALS_SLOT_DESC);
-			min_value: 0;
-			max_value: 5;
-			def_value: 0;
-				names: {
-					0: string(STR_PARAM_SIGNALS_SLOT_BOTH);
-					1: string(STR_PARAM_SIGNALS_SLOT_SEMAPHORE);
-					2: string(STR_PARAM_SIGNALS_SLOT_LIGHT);
-					3: string(STR_PARAM_SIGNALS_SLOT_SEMAPHORE_IN_LIGHT);
-					4: string(STR_PARAM_SIGNALS_SLOT_LIGHT_IN_SEMAPHORE);
-					5: string(STR_PARAM_SIGNALS_SLOT_BOTH_INVERTED);
-					};
-				}
-			}
-    param 4 {
-		param_logic_maglev_speed {
-			type: int;
-			name: string(STR_PARAM_LOGIC_MGLV_SPEED);
-			desc: string(STR_PARAM_LOGIC_MGLV_SPEED_DESC);
-			min_value: 0;
-			max_value: 65535;
-			def_value: 2222;
-			}
-		}
+	// Slots 0 through 4 were used by removed parameters.
 	param 5 {
 		param_date_start {
 			type: int;
@@ -107,7 +35,7 @@ train_width_32_px = 1;
 disable_item(FEAT_TRAINS, 0, 115);
 
 railtypetable {
-	RAIL, ELRL, MONO, MGLV, UNIV, WETR,UNI1,UNI2,UNI3,UNI4,UNI5,UNI6,UNI7,UNI8
+	RAIL, ELRL, MONO, MGLV
 }
 cargotable {
 	BRCK, BATT, BUBL, FZDR, FOOD, FRUT, FRVG, GLAS, MNSP, ENSP,      //flatbed
@@ -124,8 +52,5 @@ cargotable {
 
 //TEMPLATES
 //#include src-includes/_templates.nml
-
-//Railtypes	
-//#include src-includes/_railtypes.nml
 
 //#include src-includes/_trains.nml

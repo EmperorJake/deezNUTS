@@ -1,6 +1,6 @@
 
 //UNIVERSAL CAPACITY SWITCH
-switch(FEAT_TRAINS, SELF, switch_capacity_maglevuniversal_normal, cargo_type_in_veh){
+switch(FEAT_TRAINS, SELF, switch_capacity_maglevuniversal, cargo_type_in_veh){
 	CERE: 11;
 	CMNT: 11;
 	COLA: 11;
@@ -62,75 +62,7 @@ switch(FEAT_TRAINS, SELF, switch_capacity_maglevuniversal_normal, cargo_type_in_
 	DIAM: 11;
 	return 11;
 }
-switch(FEAT_TRAINS, SELF, switch_capacity_maglevuniversal_SLUG, cargo_type_in_veh){
-	CERE: 12;
-	CMNT: 12;
-	COLA: 12;
-	BEER: 12;
-	RFPR: 12;
-	FISH: 12;
-	MILK: 12;
-	OIL_: 12;
-	PETR: 12;
-	PLAS: 12;
-	PLST: 12;
-	WATR: 12;
-	AORE: 12;
-	LIME: 12;
-	CTCD: 12;
-	CLAY: 12;
-	POTA: 12;
-	COAL: 12;
-	CORE: 12;
-	FMSP: 12;
-	FERT: 12;
-	GRAI: 12;
-	WHEA: 12;
-	MAIZ: 12;
-	IORE: 12;
-	OLSD: 12;
-	FICR: 12;
-	RUBR: 12;
-	SCMT: 12;
-	SAND: 12;
-	GRVL: 12;
-	SUGR: 12;
-	SGBT: 12;
-	SGCN: 12;
-	TOFF: 12;
-	WOOL: 12;
-	RCYC: 12;
-	BRCK: 12;
-	BDMT: 12;
-	BATT: 12;
-	BUBL: 12;
-	FZDR: 12;
-	FOOD: 12;
-	FRUT: 12;
-	GLAS: 12;
-	GOOD: 12;
-	LVST: 12;
-	WDPR: 12;
-	MNSP: 12;
-	PAPR: 12;
-	STEL: 12;
-	SWET: 12;
-	TOYS: 12;
-	VEHI: 12;
-	ENSP: 12;
-	WOOD: 12;
-	VALU: 12;
-	GOLD: 12;
-	DIAM: 12;
-	return 12;
-}
 
-switch(FEAT_TRAINS, PARENT, switch_capacity_maglevuniversal, vehicle_type_id){
-item_SLUG: switch_capacity_maglevuniversal_SLUG;
-item_ANIMALEXPRESS: switch_capacity_maglevuniversal_SLUG;
-item_RAINBOWSLUG: switch_capacity_maglevuniversal_SLUG;
-switch_capacity_maglevuniversal_normal;
-}
 
 //ARTICULATION
 switch (FEAT_TRAINS, SELF, switch_maglevflatbed_articulated, extra_callback_info1){
@@ -155,10 +87,9 @@ item(FEAT_TRAINS, item_maglevflatbed, 611) { //ID611
         running_cost_factor:          0;
         sprite_id:                    SPRITE_ID_NEW_TRAIN;
         speed:                        0;
-        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_TILT, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
+        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
         refit_cost:                   0;
         track_type:                   MGLV;
-		curve_speed_mod:              32;
         ai_special_flag:              AI_FLAG_CARGO;
         power:                        0;
         running_cost_base:            RUNNING_COST_NONE;
@@ -184,21 +115,6 @@ item(FEAT_TRAINS, item_maglevflatbed, 611) { //ID611
 		loading_speed:		4;
 		cost_factor:		40;
 		weight:				40;
-		colour_mapping: RAINBOWWAGONS_enginecheck;
-		purchase_colour_mapping: CB_FAILED;
-	}
-}
-if (param_wagons == 0) {
-	item(FEAT_TRAINS, item_maglevflatbed, 611) {
-		property {
-		climates_available: NO_CLIMATE;
-		}
-	}
-} else  {
-	item(FEAT_TRAINS, item_maglevflatbed, 611) {
-		property {
-		climates_available: ALL_CLIMATES;
-		}
 	}
 }
 
@@ -261,10 +177,9 @@ item(FEAT_TRAINS, item_maglevhopper, 621) { //ID621
         running_cost_factor:          0;
         sprite_id:                    SPRITE_ID_NEW_TRAIN;
         speed:                        0;
-        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_TILT, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
+        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
         refit_cost:                   0;
         track_type:                   MGLV;
-		curve_speed_mod:              32;
         ai_special_flag:              AI_FLAG_CARGO;
         power:                        0;
         running_cost_base:            RUNNING_COST_NONE;
@@ -291,21 +206,8 @@ item(FEAT_TRAINS, item_maglevhopper, 621) { //ID621
 		cost_factor:		40;
 		//weight:				switch_weight_global;
 		weight:				40;
-		//colour_mapping: switch_mglv_hopper_layers_colouring;//RAINBOWWAGONS_enginecheck;
+		//colour_mapping: switch_mglv_hopper_layers_colouring;
 		purchase_colour_mapping: CB_FAILED;
-	}
-}
-if (param_wagons == 0) {
-	item(FEAT_TRAINS, item_maglevhopper, 621) {
-		property {
-		climates_available: NO_CLIMATE;
-		}
-	}
-} else  {
-	item(FEAT_TRAINS, item_maglevhopper, 621) {
-		property {
-		climates_available: ALL_CLIMATES;
-		}
 	}
 }
 
@@ -334,10 +236,9 @@ item(FEAT_TRAINS, item_maglevtanker, 631) { //ID631
         running_cost_factor:          0;
         sprite_id:                    SPRITE_ID_NEW_TRAIN;
         speed:                        0;
-        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_TILT, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
+        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
         refit_cost:                   0;
         track_type:                   MGLV;
-		curve_speed_mod:              32;
         ai_special_flag:              AI_FLAG_CARGO;
         power:                        0;
         running_cost_base:            RUNNING_COST_NONE;
@@ -363,21 +264,6 @@ item(FEAT_TRAINS, item_maglevtanker, 631) { //ID631
 		loading_speed:		4;
 		cost_factor:		40;
 		weight:				40;
-		colour_mapping: RAINBOWWAGONS_enginecheck;
-		purchase_colour_mapping: CB_FAILED;
-	}
-}
-if (param_wagons == 0) {
-	item(FEAT_TRAINS, item_maglevtanker, 631) {
-		property {
-		climates_available: NO_CLIMATE;
-		}
-	}
-} else  {
-	item(FEAT_TRAINS, item_maglevtanker, 631) {
-		property {
-		climates_available: ALL_CLIMATES;
-		}
 	}
 }
 
@@ -405,10 +291,9 @@ item(FEAT_TRAINS, item_maglevuniversal, 641) { //ID641
         running_cost_factor:          0;
         sprite_id:                    SPRITE_ID_NEW_TRAIN;
         speed:                        0;
-        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_TILT, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
+        misc_flags:                   bitmask(TRAIN_FLAG_SPRITE_STACK, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC);
         refit_cost:                   0;
         track_type:                   MGLV;
-		curve_speed_mod:              32;
         ai_special_flag:              AI_FLAG_CARGO;
         power:                        0;
         running_cost_base:            RUNNING_COST_NONE;
@@ -435,7 +320,5 @@ item(FEAT_TRAINS, item_maglevuniversal, 641) { //ID641
 		cost_factor:		40;
 		//weight:				switch_weight_global;
 		weight:				40;
-		colour_mapping: RAINBOWWAGONS_enginecheck;
-		purchase_colour_mapping: CB_FAILED;
 	}
 }

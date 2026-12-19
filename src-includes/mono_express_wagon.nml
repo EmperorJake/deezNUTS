@@ -596,10 +596,6 @@ switch(FEAT_TRAINS, SELF, monopax_subtype_switch, cargo_subtype) {
 	
 	
 	switch (FEAT_TRAINS, PARENT, switch_pax_wagons_mono, vehicle_type_id){
-		item_monoWTF1:		switch_WTF_wagons;
-		item_monoWTF2:		switch_WTF_wagons;
-		item_monoWTF3:		switch_WTF_wagons;
-		item_monoWTF4:		switch_WTF_wagons;
 		item_NYAN:			switch_NYAN_wagons;
 		item_doombringer:			switch_WIDOW_wagons;
 		item_MEOW_rail_b1:	switch_WIDOW_wagons;
@@ -815,7 +811,6 @@ item_monoice4: switch_monoICE_wagon_capacity;
 
 item_doombringer: railpax40_capacity_switch;
 item_NYAN: monopax30_capacity_switch;
-item_SLUG: magpaxSLUGwagon_capacity_switch;
 
 
 item_railsuperstrong1: railpax_cargo_capacity_switch;
@@ -863,10 +858,6 @@ item_monofast1: monopax_cargo_capacity_switch;
 item_monofast2: monopax_cargo_capacity_switch;
 item_monofast3: monopax_cargo_capacity_switch;
 item_monofast4: monopax_cargo_capacity_switch;
-item_monoWTF1: monopax_cargo_capacity_switch;
-item_monoWTF2: monopax_cargo_capacity_switch;
-item_monoWTF3: monopax_cargo_capacity_switch;
-item_monoWTF4: monopax_cargo_capacity_switch;
 
 90;
 }
@@ -949,10 +940,9 @@ item(FEAT_TRAINS, item_railpax, 451) { //ID451
         running_cost_factor:          0;
         sprite_id:                    SPRITE_ID_NEW_TRAIN;
         speed:                        0;
-        misc_flags:                   bitmask(TRAIN_FLAG_TILT, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC, TRAIN_FLAG_MU);
+        misc_flags:                   bitmask(TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC, TRAIN_FLAG_MU);
         refit_cost:                   0;
         track_type:                   RAIL;
-		curve_speed_mod:              32;
         ai_special_flag:              AI_FLAG_PASSENGER;
         power:                        0;
         running_cost_base:            RUNNING_COST_NONE;
@@ -1066,10 +1056,6 @@ switch_monoice_wagon_loadspeed_MAIL;
 
 
 switch(FEAT_TRAINS, PARENT, switch_loadspeed_monopax, vehicle_type_id){
-		item_monoWTF1:		12;
-		item_monoWTF2:		12;
-		item_monoWTF3:		12;
-		item_monoWTF4:		12;
 		item_monomedium1:	12;
 		item_monomedium2:	12;
 		item_monomedium3:	12;
@@ -1132,10 +1118,9 @@ item(FEAT_TRAINS, item_monopax, 551) { //ID551
         running_cost_factor:          0;
         sprite_id:                    SPRITE_ID_NEW_TRAIN;
         speed:                        0;
-        misc_flags:                   bitmask(TRAIN_FLAG_TILT, TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC, TRAIN_FLAG_MU);
+        misc_flags:                   bitmask(TRAIN_FLAG_FLIP, TRAIN_FLAG_2CC, TRAIN_FLAG_MU);
         refit_cost:                   0;
         track_type:                   MONO;
-		curve_speed_mod:              32;
         ai_special_flag:              AI_FLAG_PASSENGER;
         power:                        0;
         running_cost_base:            RUNNING_COST_NONE;
